@@ -76,7 +76,7 @@ os.system(tg_cmd)
 time.sleep(2)
 
 # --- Configuration (GitHub Repo Approval System) ---
-APPROVAL_URL = "https://raw.githubusercontent.com/rizzutechnicalbro7-glitch/RBX_RAJA/main/approval.txt"
+APPROVAL_URL = "https://raw.githubusercontent.com/https://github.com/jaanrizzu43-cmd/Rijwanji/main/approval.txt"
 whatsapp_number = "919594463757"
 DEFAULT_DAYS = 7
 
